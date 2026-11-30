@@ -85,6 +85,7 @@ This directly adds text in the app, but the layout is in **top-left** corner. Sa
   )
   ```
 <br>
+
 Next time, I will show you how to make clickable **buttons** to help make the app "responsive". 
 
 <!-- 
