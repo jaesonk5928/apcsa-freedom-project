@@ -88,6 +88,11 @@ This directly adds text in the app, but the layout is in **top-left** corner. Sa
 
 Next time, I will show you how to make clickable **buttons** to help make the app "responsive". 
 
+### 11/30/26
+This week, I have learned how to make 
+
+
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
