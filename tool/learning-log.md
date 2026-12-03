@@ -58,11 +58,6 @@ void main() {
   ```
 * Next learning log, I will show how to make the bottom navbar (with home & settings), which takes more time to make. It requires image icons to upload from files in your computer
 
-
-
-
-
-
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
