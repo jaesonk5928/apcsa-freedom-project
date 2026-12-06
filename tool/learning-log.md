@@ -51,12 +51,75 @@ void main() {
   
   * Some code to implement a "banner" (just a navbar) in the app:
   
-  ```java
+  ```js
   appBar: AppBar(
       title: Text('App Title')
       ) // AppBar (Navbar)
   ```
 * Next learning log, I will show how to make the bottom navbar (with home & settings), which takes more time to make. It requires image icons to upload from files in your computer
+
+### 11/26/26
+After the last learning log, I've been invested into watching this video for the past couple weeks. By the way, the name of the video is **Flutter Tutorial For Beginners in 3 hours**. It's exactly _3:15:32_ long. The video link is [here](https://www.youtube.com/watch?v=CD1Y2DmL5JM). 
+
+  * The method to making content inside the middle of the app is simple. The code is similar to HTML, as we need a `body` to write the code in order for text to appear inside the app. Here is an example:
+  ```js
+  body: Text ('Here is a text displayed'), 
+  ```
+This directly adds text in the app, but the layout is in **top-left** corner. Same thing with _HTML_, we need to use `margins`, `padding`, and `text-align` to align the text. (We will learn this later in the video. 
+
+* As I stated, there are multiple steps into making a bottom nav-bar. One-by-one:
+  * Write `bottomNavagationBar: bottomNavagationBar()` to declare one
+  * Under, state `items: [BottomNavagationBarItem]` to add the icons in the navbar.
+  * After-Result:
+  <br>
+  
+  ```js
+  BottomNavagationBarItem(
+  label: 'Home',
+  icon: Icon(Icons.home)
+  )
+  
+  BottomNavagationBarItem(
+  label: 'Settings',
+  icon: Icon(Icons.settings)
+  )
+  ```
+<br>
+
+Next time, I will show you how to make clickable **buttons** to help make the app "responsive". (**I never mentioned this, but Flutter uses HTML, CSS, Javascript and Java all in one**)!
+
+### 12/6/26
+This week, I have learned how to make buttons in Flutter, an important _piece of the puzzle_ of creating an app to make it "**interactive**" to users. 
+
+* Some things to know about creating a button: 
+
+  * The order to create a button is similar to how HTML functions. 
+
+  * There is a **body** class
+    * The button belongs as a "child" trait, so it needs to be inside the body in order to function. 
+
+  * The code for making a simple clickable button is: 
+  ```js
+  child: ElevatedButton(
+    onPressed: () {},
+    child: const Text('Click'),
+  ) // Elevated button with the word "click"
+  ```
+  - This button is also centered in the screen as default, so we need to adjust it using margins and padding (coming soon).
+
+To get it out of the way, to make variables (simple), it's in _Java_ format:
+
+  ```java
+  String buttonName = 'Click';
+  ```
+Next time I will show you how to manipulate variables to make the app more reactive. 
+
+(Btw, here is the video stopping point **time-stamp** -> `1:34:55`)
+
+
+
+
+
 
 <!-- 
 * Links you used today (websites, videos, etc)
