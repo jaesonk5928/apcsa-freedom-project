@@ -116,10 +116,31 @@ Next time I will show you how to manipulate variables to make the app more react
 
 (Btw, here is the video stopping point **time-stamp** -> `1:34:55`)
 
+### 12/12/26
+Here is the time stamp I've finished on after writing the previous **learning log**: (`1:35:00`-`2:03:22`)
 
+This section talks about "**columns**" and how to shift the clickable buttons around, so it aligns with the screen's display for _phones_.
 
+The point of columns is to help the app become "_readable_" (in terms of design) to the user. In order to implement this into Flutter, we need to look back at the **buttons** code to modify it. To shift the buttons, we need to use `height` and `width`, similarly to CSS (Cascading Style Sheets)
 
+```js
+Padding(
+  padding: const EdgeInsets.only(left: 50, top: 20),
+  child: ElevatedButton(
+    onPressed: () {},
+    child: const Text('Click me'),
+  ),
+)
+```
+This example uses padding to change the position of the button in the app. To explain in more detail, the button shifts 50 `pixels` from the left and 20 `pixels` from the top. 
 
+By the way, there is secret code that I haven't mentioned that makes the shifting process much faster. The `MainAxisAlignment.center`,  `MainAxisAlignment.start` and `MainAxisAlignment.end`. 
+
+* The `.start` starts the alignment
+* The `.center` processes the alignment
+* The `.end` ends the alignment
+
+Next learning log, I will show you how to use `row` widget and `double.infinity`. 
 
 <!-- 
 * Links you used today (websites, videos, etc)
