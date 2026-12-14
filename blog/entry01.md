@@ -30,7 +30,7 @@ Since this is the first blog entry, I am at the 1st step in the **EDP**. The fir
 During my **Part Gov** class, the teacher really explained how to use keywords like **impact**, **history**, and **community** to help recieve the most up-to-date articles to write the most accurate paper. 
 
 #### Consideration
-When considering what to prioritize first in terms of school/homework, this skill comes in handy. For example, last week (during the weekend), when I had to consider finishing a whole _AP Business_ canvas slide to do that counts as a "quiz", or a writeup that counts as a "classwork" first, I considered doing the slides first, as it is worth more, increasing my consideration skills. 
+When considering what to prioritize first in terms of school/homework, this skill comes in handy. For example, last week (during the weekend), when I had to consider finishing a whole _AP Business_ canvas slide to do that counts as a "quiz", or a writeup that counts as a "classwork" first, I considered doing the slides first, as it is worth more, increasing my consideration skills.
 
 
 
