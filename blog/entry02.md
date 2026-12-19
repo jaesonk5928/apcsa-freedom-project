@@ -49,15 +49,24 @@ Padding(
 ```
 In this example, we are moving the button 50 _pixels_ from the left and 20 _pixels_ from the top.
 
-#### Winter-Break Goals 
+#### Winter-Break Goals (FP)
+**My goals for the winter break are to**: 
 
-
+* Finish the **3-hour** video that I'm currently watching to process all the memory either _before_ **OR** _near the end_ of winter-break.
+* Tinker more in the `tool` folder and try to test a game function (like **click to spin**) in order to finish that process.
+* Spend time with family while giving some time to do more homework for other classes (and maybe do the **extra-credit** assignment) 
 
 ### EDP (Engineering Design Process)
+Since my first blog entry, I've moved on from the 1st step in the EDP to the 2nd step, **Researching the problem**. To recap, many problems with **RNG** (Random-Number Generator) games are the lack of fundamentals besides rolling for the "rarest" object. It gets repetitive after a long period of time. I want to research which **factors** players complain the most about. One major factor that I found (and prior experience) during my research is the psychological thought process of luck. The next step I will be taking is Step 3: **Brainstorm possible solutions**. I will think of more **out-of-the box** solutions to help combat repetitiveness. 
 
+### Skills
+2 skills that I overlooked more are **Time Management** & **Creativity**
 
-
-
+#### Time Management
+When writing this blog, I also had a writeup due the same day, **12/21**! So my time management skills were activating, meaning I locked in and did both 1 day withen each other, so I can focus on other things, like family & _Part Gov_ Survey `:(`
+ 
+#### Creativity
+I improved massively on my creativity, as in school, I would constantly ask random students to take my survey for my Part Gov survey. Then I got creative and looked online to search up methods to spread my respondents quicker. I would then change the ways & make my own custom improvements.  
 
 [Previous](entry01.md) | [Next](entry03.md)
 
